@@ -1,6 +1,6 @@
 cask "openssh-sk" do
   version "OpenSSH_10.6"
-  sha256 "655b783cab7c515cdf0cfb08567908d6eefa7c2475055fcf7ec49ab94c5f98ae"
+  sha256 "9c2547165a13907a32243aace8ba9673574503fa718f9c6c35e0007b3c4cb80d"
 
   url "https://github.com/fancybear-dev/homebrew-openssh-sk/releases/download/#{version}/sk-libfido2.dylib"
   name "OpenSSH SK Middleware"
